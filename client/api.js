@@ -1,7 +1,7 @@
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://10.155.222.31:5001/api';
+const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://10.248.0.222:5001/api';
 const TIMEOUT = parseInt(process.env.EXPO_PUBLIC_API_TIMEOUT || '10000', 10);
 const UPLOAD_TIMEOUT = 60000;
 

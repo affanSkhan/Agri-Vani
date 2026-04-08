@@ -55,7 +55,7 @@ const LoginScreen = ({ navigation }) => {
       setIsLoading(true);
 
       // ✅ Uses env-configured API URL (port 5001, correct /api/auth route)
-      const API_BASE = process.env.EXPO_PUBLIC_API_URL || 'http://10.155.222.31:5001/api';
+      const API_BASE = process.env.EXPO_PUBLIC_API_URL || 'http://10.248.0.222:5001/api';
       console.log('🔐 API Base:', API_BASE);
 
       // Step 1: Try to register (creates account if user is new)
